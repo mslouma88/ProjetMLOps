@@ -1,4 +1,4 @@
-black==24.8.0
+black==26.10.1
 cloudpickle==3.0.0
 docker==7.1.0
 Flask==3.0.3
